@@ -9,7 +9,7 @@ hero:
       <iframe
         src="https://script.google.com/macros/s/AKfycbw0ZBut_APwInsnnt1b-ik-vwe7LOLge_ZrCoQdYHY39Mu8taJdoSX7jiJrA8EvCURm/exec"
         width="100%"
-        height="1500"
+        height="600"
         frameborder="0"
         marginheight="0"
         marginwidth="0"
